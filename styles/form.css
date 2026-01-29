@@ -1,0 +1,322 @@
+.titulo {
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+
+}
+
+.sobre {
+    display: flex;
+    gap: 1rem;
+
+    & .inicio {
+        display: flex;
+        flex-direction: column;
+        width: 280px;
+
+    }
+
+    & .fim {
+        display: flex;
+        flex-direction: column;
+        width: 280px;
+    }
+}
+
+.container2 {
+    margin-top: 48px;
+
+    & p {
+        margin-bottom: 24px;
+    }
+}
+
+.info {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.info .type-switch {
+  display: flex;
+  width: 272px;
+  height: 48px;
+  background-color: var(--input-base);
+  border: 1px solid var(--input-stroke);
+  border-radius: 5px;
+  padding: 4px; /* importante */
+}
+
+.info .type-option {
+  flex: 1;
+  cursor: pointer;
+}
+
+.info .type-option input {
+  display: none;
+
+}
+
+.info .type-option .option {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 5px;
+  transition: background 0.2s;
+  color: var(--text-body);
+
+}
+
+/* selecionado */
+.info .type-option input:checked + .option {
+  background-color: var(--input-placeholder);
+  color: var(--text-heading);
+}
+
+/* foco via teclado */
+.info .type-option:has(input:focus-visible) .option {
+  outline: 2px solid #60a5fa;
+  
+}
+
+.local {
+    display: flex;
+    flex-direction: column;
+
+    & input {
+        width: 272px;
+    }
+}
+
+
+.textarea {
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+}
+
+input {
+    border-radius: 5px;
+    height: 48px;
+    background-color: var(--input-base);
+    padding: 10px;
+    color: var(--input-placeholder);
+    border: 1px solid var(--input-stroke);
+}
+
+textarea {
+    background-color: var(--input-base);
+    border-radius: 5px;
+    color: var(--input-placeholder);
+    padding: 10px;
+    border: 1px solid var(--input-stroke);
+}
+
+
+.cores {
+    display: flex;
+    max-width: 100%;
+    gap: 10px;
+    cursor: pointer;
+
+    & input {
+        display: none;
+    }
+
+    & span {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        display: inline-block;
+        border: 2px solid var(--shape-button);
+    }
+
+    & input:hover, span:hover {
+        border: 5px solid var(--shape-hover);
+    }
+
+    & input:checked + span {
+        border: 5px solid var(--brand-light);
+    }
+
+}
+
+.card1, .card2, .card3 {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.theme-card {
+    width: 134px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    background-color: var(--shape-button);
+    border-radius: 5px;
+    cursor: pointer;
+
+    & img {
+        width: 100%;
+        height: 64px;
+    }
+
+    & span {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin: 10px 0;
+        color: var(--text-heading);
+    }
+
+    & input {
+        display: none;
+    }
+
+    & input:hover, .card:hover {
+        outline: 2px solid var(--shape-hover);
+        border-radius: 5px;
+    }
+
+    & input:checked + .card {
+        outline: 2px solid var(--brand-light);
+        border-radius: 5px;
+
+    }
+}
+
+.style-toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.switch {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.switch input {
+  display: none;
+}
+
+/* trilho */
+.slider {
+  position: absolute;
+  inset: 0;
+  background-color: #2a2a2a;
+  border-radius: 999px;
+  transition: background 0.2s;
+}
+
+/* bolinha */
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  top: 3px;
+  background-color: #1f1f1f;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+/* ligado */
+.switch input:checked + .slider {
+  background-color: #3b82f6; /* azul do destaque */
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+/* foco teclado */
+.switch:has(input:focus-visible) .slider {
+  outline: 2px solid #60a5fa;
+}
+
+.estilos {
+    display: flex;
+    justify-content: center;
+    & .style-toggle {
+        display: flex;
+        width: 178px;
+    }
+
+    & .foto {
+        display: flex;
+        flex-direction: column;
+
+        & input {
+            border: none;
+            background-color: var(--input-base);
+            outline: none;
+        }
+
+        & .fotinha {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background-color: var(--shape-button);
+            border-radius: 8px;
+        }
+    }
+}
+
+.nomeContato {
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+}
+
+.email {
+    display: flex;
+    flex-direction: column;
+    width: 272px;
+}
+
+.telefone {
+    display: flex;
+    flex-direction: column;
+    width: 272px;
+
+}
+
+.juntaEmail {
+    display: flex;
+    gap: 16px;
+}
+
+.termos, .sms, .atualizacao {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    color: var(--text-heading);
+    background-color: var(--brand-dark);
+    padding: 10px;
+    gap: 5px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
